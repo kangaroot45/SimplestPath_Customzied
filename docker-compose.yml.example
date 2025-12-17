@@ -1,0 +1,19 @@
+services:
+  postgres:
+    image: postgis/postgis:14-3.3
+    container_name: my_container_name
+    network_mode: host
+    environment:
+      POSTGRES_DB: my_database
+      POSTGRES_USER: my_db_user
+      POSTGRES_PASSWORD: my_db_password
+      POSTGRES_HOST_AUTH_METHOD: trust
+      LC_ALL: C.UTF-8
+      LANG: C.UTF-8
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./schema.sql:/docker-entrypoint-initdb.d/01-schema.sql
+    restart: unless-stopped
+
+volumes:
+  postgres_data:

@@ -1,0 +1,14 @@
+# Ignore data files
+walk_network.json
+
+# Ignore environment variable files
+.env
+docker-compose.yml
+
+# Ignore compiled Python files
+__pycache__/
+*.pyc
+
+# Ignore results
+*.xlsx
+*.zip
