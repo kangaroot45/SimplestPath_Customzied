@@ -49,12 +49,13 @@ echo "🔍 Testing database connection..."
 python3 -c "
 import psycopg2
 try:
+    # Replace the placeholders with actual connection parameters
     conn = psycopg2.connect(
-        host='localhost',
-        port='5432',
-        database='simplest_custom',
-        user='postgres',
-        password='postgres'
+        host='.',
+        port='.',
+        database='.',
+        user='.',
+        password='.'
     )
     print('✅ Database connection successful')
     conn.close()
